@@ -1,0 +1,248 @@
+{
+ "R_T1": {
+  "default": true,
+  "group": "ref",
+  "base": "T1"
+ },
+ "R_T2": {
+  "default": true,
+  "group": "ref",
+  "base": "T2"
+ },
+ "P2_T2_pi0": {
+  "p_inter": 0.0,
+  "group": "P2",
+  "base": "T2"
+ },
+ "P2_T2_pi0.2": {
+  "p_inter": 0.2,
+  "group": "P2",
+  "base": "T2"
+ },
+ "P2_T2_pi0.6": {
+  "p_inter": 0.6,
+  "group": "P2",
+  "base": "T2"
+ },
+ "P2_T2_pi0.8": {
+  "p_inter": 0.8,
+  "group": "P2",
+  "base": "T2"
+ },
+ "P3_T1_ba4.3": {
+  "beta_over_alpha": 4.3,
+  "alpha": 0.009570541264454148,
+  "beta": 0.04115332743715283,
+  "group": "P3",
+  "base": "T1"
+ },
+ "P3_T1_ba1.8": {
+  "beta_over_alpha": 1.8,
+  "alpha": 0.018115667393431067,
+  "beta": 0.032608201308175926,
+  "group": "P3",
+  "base": "T1"
+ },
+ "P3_T1_ba1": {
+  "beta_over_alpha": 1.0,
+  "alpha": 0.025361934350803493,
+  "beta": 0.025361934350803493,
+  "group": "P3",
+  "base": "T1"
+ },
+ "P3_T1_ba0.5": {
+  "beta_over_alpha": 0.5,
+  "alpha": 0.03381591246773799,
+  "beta": 0.016907956233868995,
+  "group": "P3",
+  "base": "T1"
+ },
+ "P3_T1_ba0.2": {
+  "beta_over_alpha": 0.2,
+  "alpha": 0.04226989058467249,
+  "beta": 0.008453978116934498,
+  "group": "P3",
+  "base": "T1"
+ },
+ "P3_T1_ba0.07": {
+  "beta_over_alpha": 0.07,
+  "alpha": 0.04740548476785699,
+  "beta": 0.0033183839337499895,
+  "group": "P3",
+  "base": "T1"
+ },
+ "P3_T2_ba4.3": {
+  "beta_over_alpha": 4.3,
+  "alpha": 0.009570541264454148,
+  "beta": 0.04115332743715283,
+  "group": "P3",
+  "base": "T2"
+ },
+ "P3_T2_ba1.8": {
+  "beta_over_alpha": 1.8,
+  "alpha": 0.018115667393431067,
+  "beta": 0.032608201308175926,
+  "group": "P3",
+  "base": "T2"
+ },
+ "P3_T2_ba1": {
+  "beta_over_alpha": 1.0,
+  "alpha": 0.025361934350803493,
+  "beta": 0.025361934350803493,
+  "group": "P3",
+  "base": "T2"
+ },
+ "P3_T2_ba0.5": {
+  "beta_over_alpha": 0.5,
+  "alpha": 0.03381591246773799,
+  "beta": 0.016907956233868995,
+  "group": "P3",
+  "base": "T2"
+ },
+ "P3_T2_ba0.2": {
+  "beta_over_alpha": 0.2,
+  "alpha": 0.04226989058467249,
+  "beta": 0.008453978116934498,
+  "group": "P3",
+  "base": "T2"
+ },
+ "P3_T2_ba0.07": {
+  "beta_over_alpha": 0.07,
+  "alpha": 0.04740548476785699,
+  "beta": 0.0033183839337499895,
+  "group": "P3",
+  "base": "T2"
+ },
+ "P4_T1_light": {
+  "psmin": [
+   0.6,
+   0.3,
+   0.1
+  ],
+  "group": "P4",
+  "base": "T1"
+ },
+ "P4_T1_heavy": {
+  "psmin": [
+   0.1,
+   0.3,
+   0.6
+  ],
+  "group": "P4",
+  "base": "T1"
+ },
+ "P4_T2_light": {
+  "psmin": [
+   0.6,
+   0.3,
+   0.1
+  ],
+  "group": "P4",
+  "base": "T2"
+ },
+ "P4_T2_heavy": {
+  "psmin": [
+   0.1,
+   0.3,
+   0.6
+  ],
+  "group": "P4",
+  "base": "T2"
+ },
+ "P5_T1_sd21_768": {
+  "model": "sd21_768",
+  "deadline_scale": 2.248296859446159,
+  "jpeg_scale": 2.25,
+  "group": "P5",
+  "base": "T1"
+ },
+ "P5_T1_sd15_512": {
+  "model": "sd15_512",
+  "deadline_scale": 1.0888571487729404,
+  "jpeg_scale": 1.0,
+  "group": "P5",
+  "base": "T1"
+ },
+ "P5_T2_sd21_768": {
+  "model": "sd21_768",
+  "deadline_scale": 2.248296859446159,
+  "jpeg_scale": 2.25,
+  "group": "P5",
+  "base": "T2"
+ },
+ "P5_T2_sd15_512": {
+  "model": "sd15_512",
+  "deadline_scale": 1.0888571487729404,
+  "jpeg_scale": 1.0,
+  "group": "P5",
+  "base": "T2"
+ },
+ "P6_T1_bw5": {
+  "bw_MHz": 5.0,
+  "group": "P6",
+  "base": "T1"
+ },
+ "P6_T1_bw2": {
+  "bw_MHz": 2.0,
+  "group": "P6",
+  "base": "T1"
+ },
+ "P6_T1_bw1": {
+  "bw_MHz": 1.0,
+  "group": "P6",
+  "base": "T1"
+ },
+ "P6_T2_bw5": {
+  "bw_MHz": 5.0,
+  "group": "P6",
+  "base": "T2"
+ },
+ "P6_T2_bw2": {
+  "bw_MHz": 2.0,
+  "group": "P6",
+  "base": "T2"
+ },
+ "P6_T2_bw1": {
+  "bw_MHz": 1.0,
+  "group": "P6",
+  "base": "T2"
+ },
+ "P7_T1_mmpp3": {
+  "mmpp_ratio": 3.0,
+  "group": "P7",
+  "base": "T1"
+ },
+ "P7_T1_mmpp9": {
+  "mmpp_ratio": 9.0,
+  "group": "P7",
+  "base": "T1"
+ },
+ "P7_T2_mmpp3": {
+  "mmpp_ratio": 3.0,
+  "group": "P7",
+  "base": "T2"
+ },
+ "P7_T2_mmpp9": {
+  "mmpp_ratio": 9.0,
+  "group": "P7",
+  "base": "T2"
+ },
+ "P8_T1": {
+  "theta": [
+   0,
+   1.5,
+   2
+  ],
+  "group": "P8",
+  "base": "T1"
+ },
+ "P8_T2": {
+  "theta": [
+   0,
+   1.5,
+   2
+  ],
+  "group": "P8",
+  "base": "T2"
+ }
+}

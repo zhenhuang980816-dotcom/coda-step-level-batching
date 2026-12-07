@@ -1,0 +1,15 @@
+# Joint Admission Control and Step-Level Batching for AIGC Services in Mobile Edge Computing
+# Python 3.10. The GPU parts and the DRL baselines ran with numpy 1.26.4, torch 2.2.2 (CUDA 11.8), diffusers 0.25.1
+# and transformers 4.35.2 on Linux x86_64.
+
+# simulator, analyses and figures (CPU)
+numpy==1.26.4
+scipy
+networkx
+matplotlib
+
+# GPU parts (timing, quality, prototype) and DRL baselines
+torch==2.2.2
+diffusers==0.25.1
+transformers==4.35.2
+Pillow

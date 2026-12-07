@@ -1,0 +1,13 @@
+{
+ "name": "p1_main",
+ "timing": "../data/timing_v100_s4.json",
+ "quality": "../data/quality_s4.json",
+ "jpeg": "../data/jpeg_bits_s2.json",
+ "dl_mode": "edf",
+ "H": 300.0,
+ "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+ "scenarios": {"T1": [0.9, 1.1, 1.3, 1.5, 1.7, 1.9], "T2": [0.3, 0.5, 0.7, 0.9, 1.1, 1.3, 1.5, 1.7, 1.9]},
+ "schemes": ["CoDA", "CoDA-noM3", "CoDA-M1", "CoDA-edf_lrw", "F-drop", "F-defer", "E", "D", "C", "B", "A", "TS", "ET",
+             "GAO", "BD-roll-full"],
+ "ub_all": true
+}
